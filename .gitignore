@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C Extensions
+*.so
+
+# Environments (Pastas de ambiente virtual)
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dados e Logs (Arquivos gerados pelo script)
+*.csv
+*.log
+*.json
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Credenciais e Variáveis de Ambiente
+.env
