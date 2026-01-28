@@ -32,6 +32,7 @@ A separação de responsabilidades segue rigorosamente o padrão de camadas:
     pip install selenium webdriver-manager pandas requests
     
     ```
+    ou utilizar o arquivo "requirements.txt"
 
 ## 🛡️ Diferenciais Técnicos (Resiliência & RPA)
 
