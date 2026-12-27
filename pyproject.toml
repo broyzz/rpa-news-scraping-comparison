@@ -1,0 +1,53 @@
+[project]
+name = "rpa-news-scraping-comparison"
+version = "1.0.0"
+description = "Compara três formas de coletar notícias financeiras: navegador, API e RSS"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Bruno Oliveira Marques" }]
+requires-python = ">=3.11"
+keywords = ["rpa", "web-scraping", "selenium", "rss", "clean-architecture"]
+dependencies = [
+    "defusedxml>=0.7.1",
+    "python-dotenv>=1.0",
+    "requests>=2.32",
+    "selenium>=4.20",
+]
+
+[project.scripts]
+noticias = "noticias.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/broyzz/rpa-news-scraping-comparison"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/noticias"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+files = ["src"]
+strict = true
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "responses>=0.26.3",
+    "ruff>=0.17.8",
+    "types-defusedxml>=0.7.0.20261226",
+    "types-requests>=2.33.0.20261030",
+]
